@@ -1,4 +1,6 @@
 {{-- ==================== layouts/app.blade.php ==================== --}}
+{{-- ==================== layouts/app.blade.php ==================== --}}
+
 <!DOCTYPE html>
 <html lang="en">
 
